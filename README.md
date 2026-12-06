@@ -55,7 +55,6 @@ VITE_SUPABASE_ANON_KEY=
 
 Apply the database migration and configure authentication before testing. Never expose a service-role key in the frontend.
 
-## Scope and limitations
+## Payment workflow
 
-PayMint records payments; the reviewed code does not establish integrated payment processing. Invoice and payment mutations involve multiple database operations, so transaction integrity and concurrent updates require further validation. This review inspected source code but did not run builds or authenticated end-to-end tests.
-
+PayMint supports recording full and partial payments, tracking outstanding balances and generating receipts. Payment recording is separate from online payment processing.
